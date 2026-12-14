@@ -1,0 +1,9 @@
+Model,Operation,Rate,F1_mean,F1_std,Recall_mean,Precision_mean
+GCN (node features + graph),add,0.05,0.657,0.008,0.673,0.641
+GCN (node features + graph),add,0.1,0.605,0.004,0.562,0.655
+GCN (node features + graph),delete,0.05,0.75,0.003,0.874,0.657
+GCN (node features + graph),delete,0.1,0.75,0.003,0.872,0.659
+Logistic Regression (graph features),add,0.05,0.324,0.004,0.281,0.382
+Logistic Regression (graph features),add,0.1,0.158,0.003,0.099,0.39
+Logistic Regression (graph features),delete,0.05,0.534,0.002,0.909,0.378
+Logistic Regression (graph features),delete,0.1,0.533,0.001,0.907,0.377

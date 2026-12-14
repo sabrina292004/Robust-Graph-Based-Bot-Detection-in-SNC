@@ -1,0 +1,13 @@
+Condition,Model,Precision,Recall,F1,AP
+Clean,Logistic Regression,0.38,0.915,0.537,0.421
+Edges -10%,Logistic Regression,0.377,0.907,0.533,0.422
+Edges +10%,Logistic Regression,0.39,0.099,0.158,0.367
+Poison 10%,Logistic Regression,0.381,0.914,0.537,0.421
+Poison 20%,Logistic Regression,0.381,0.899,0.535,0.415
+Poison 20% + defense,Logistic Regression,0.378,0.904,0.532,0.418
+Clean,GCN,0.653,0.874,0.748,0.808
+Edges -10%,GCN,0.659,0.872,0.75,0.809
+Edges +10%,GCN,0.655,0.562,0.605,0.677
+Poison 10%,GCN,0.744,0.666,0.702,0.745
+Poison 20%,GCN,0.912,0.142,0.246,0.69
+Poison 20% + defense,GCN,0.859,0.336,0.482,0.701

@@ -1,0 +1,3 @@
+Model,Precision,Recall,F1,TN,FP,FN,TP
+Logistic Regression (graph features),0.38,0.915,0.537,1006,1230,70,754
+GCN (node features + graph),0.653,0.874,0.748,1854,382,104,720

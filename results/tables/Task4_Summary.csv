@@ -1,0 +1,7 @@
+Model,Mode,Rate,F1_mean,F1_std,Recall_mean,Precision_mean
+GCN (node features + graph),bot2human,0.1,0.702,0.015,0.666,0.744
+GCN (node features + graph),bot2human,0.2,0.246,0.02,0.142,0.912
+GCN (node features + graph),mixed,0.2,0.64,0.023,0.718,0.58
+Logistic Regression (graph features),bot2human,0.1,0.537,0.002,0.914,0.381
+Logistic Regression (graph features),bot2human,0.2,0.535,0.006,0.899,0.381
+Logistic Regression (graph features),mixed,0.2,0.528,0.008,0.903,0.373
