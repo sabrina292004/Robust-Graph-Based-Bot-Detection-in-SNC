@@ -1,0 +1,23 @@
+# Dataset and archives
+data/*
+!data/README.md
+*.zip
+*.pt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large intermediate files (keep the summary CSVs, not the full edge list)
+results/tables/MGTAB_Mention_Edges.csv
+results/tables/Task2_Predictions.csv
+results/gephi/MGTAB_clean.gexf
